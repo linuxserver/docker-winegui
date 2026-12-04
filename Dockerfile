@@ -11,7 +11,6 @@ LABEL maintainer="thelamer"
 
 # title
 ENV TITLE=WineGUI \
-    NO_FULL=true \
     SELKIES_DESKTOP=true \
     PIXELFLUX_WAYLAND=true
 
